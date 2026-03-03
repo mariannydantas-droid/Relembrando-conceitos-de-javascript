@@ -1,0 +1,31 @@
+O que é uma variável?
+é uma caixinha que guarda uma informação que pode mudar.
+
+Diferença entre let, var e const.
+Let é quando o valor vai mudar, o var é uma jeito antigo e problematico 
+para criar uma variavel. E a const é usado quando o valor não vai mudar nunca.
+
+O que é uma função?
+função é um comando guardado que só acontece quando chama ele 
+(Função = uma ação guardada
+Chamar a função = mandar ela fazer a ação).
+
+O que é um array?
+array é tipo uma variavel, só que a array guarda varias coisas juntas, ja a variavel
+guarda só uma coisa
+
+O que é um objeto?
+é uma caixinha que guarda varias informações organizadas sobre uma coisa só.
+
+O que é uma condição (if/else)?
+é quando o programa toma uma decisão (SE acontecer isso -> faz isso
+SENÃO -> faz outra coisa).
+
+O que é um laço de repetição?
+é o for loop, que é um comando que manda o computador repetir algo varias vezes.
+
+O que é JSON?
+JSON é um jeito organizado de guardar e enviar informações, ele é bem parecido com o
+Objeto, a difença é que o Objeto é a informação viva dentro do
+programa e o JSON é a versão em texto dessa informação para enviar(Objeto = pessoa de verdade
+JSON = foto da pessoa)
